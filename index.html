@@ -4,27 +4,40 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HW №01</title>
-    <link rel="shortcut icon" href="./images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:wght@800&family=Roboto:wght@400;500;700;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="shortcut icon" href="./images/favicon.ico" />
+    <title>Portfolio</title>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <a href="/">WebStudio</a>
-            <ul>
-                <li><a href="">Studio</a></li>
-                <li><a href="">Portfolio</a></li>
-                <li><a href="">Contacts</a></li>
+    <header class="header">
+        <nav class="header-nav">
+            <a class="header-nav__logo-blue link" href="./index.html">Web<span
+                    class="header-nav__logo-black">Studio</span></a>
+            <ul class="header-nav__list list">
+                <li class="header-nav__item">
+                    <a class="header-nav__link link" href="./index.html">Studio</a>
+                </li>
+                <li class="header-nav__item">
+                    <a class="header-nav__link link" href="./portfolio.html">Portfolio</a>
+                </li>
+                <li class="header-nav__item">
+                    <a class="header-nav__link link" href="">Contacts</a>
+                </li>
             </ul>
         </nav>
-        <address>
-            <ul>
-                <li>
-                    <a href="mailto:info@devstudio.com">info@devstudio.com</a>
+        <address class="header-contacts">
+            <ul class="header-contacts__list list">
+                <li class="header-contacts__item">
+                    <a class="header-contacts__link link" href="mailto:info@devstudio.com">info@devstudio.com</a>
                 </li>
-                <li>
-                    <a href="tel:+110001111111">+11 (000) 111-11-11</a>
+                <li class="header-contacts__item">
+                    <a class="header-contacts__link link" href="tel:+110001111111">+11 (000) 111-11-11</a>
                 </li>
             </ul>
         </address>
@@ -95,11 +108,61 @@
                 </li>
             </ul>
         </section>
+
+        <section class="gallery">
+            <h2 class="hidden">Our Portfolio</h2>
+
+            <ul class="gallery__list list">
+                <li class="gallery__item">
+                    <a class="gallery__link link"><img class="gallery__image" src="./images/portfolio-01.jpg"
+                            alt="Banking App Interface Concept" width="360" />
+                        <h2 class="gallery__title">Banking App Interface Concept</h2>
+                        <p class="gallery__text">App</p>
+                    </a>
+                </li>
+                <li class="gallery__item">
+                    <a class="gallery__link link">
+                        <img class="gallery__image" src="./images/portfolio-02.jpg" alt="Cashless Payment"
+                            width="360" />
+                        <h2 class="gallery__title">Cashless Payment</h2>
+                        <p class="gallery__text">Marketing</p>
+                    </a>
+                </li>
+                <li class="gallery__item">
+                    <a class="gallery__link link"><img class="gallery__image" src="./images/portfolio-03.jpg"
+                            alt="Meditation App" width="360" />
+                        <h2 class="gallery__title">Meditation App</h2>
+                        <p class="gallery__text">App</p>
+                    </a>
+                </li>
+                <li class="gallery__item">
+                    <a class="gallery__link link"><img class="gallery__image" src="./images/portfolio-04.jpg"
+                            alt="Taxi Service" width="360" />
+                        <h2 class="gallery__title">Taxi Service</h2>
+                        <p class="gallery__text">Marketing</p>
+                    </a>
+                </li>
+                <li class="gallery__item">
+                    <a class="gallery__link link"><img class="gallery__image" src="./images/portfolio-05.jpg"
+                            alt="Screen Illustrations" width="360" />
+                        <h2 class="gallery__title">Screen Illustrations</h2>
+                        <p class="gallery__text">Design</p>
+                    </a>
+                </li>
+                <li class="gallery__item">
+                    <a class="gallery__link link">
+                        <img class="gallery__image" src="./images/portfolio-06.jpg" alt="Online Courses" width="360" />
+                        <h2 class="gallery__title">Online Courses</h2>
+                        <p class="gallery__text">Marketing</p>
+                    </a>
+                </li>
+            </ul>
+        </section>
     </main>
 
-    <footer>
-        <a href="/">WebStudio</a>
-        <p>
+    <footer class="footer">
+        <a class="footer__logo-blue link" href="./index.html">Web<span class="footer__logo-white">Studio</span></a>
+        <p class="footer__text">
             Increase the flow of customers and sales for your business with digital
             marketing & growth solutions.
         </p>
