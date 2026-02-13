@@ -236,10 +236,6 @@ body {
 	letter-spacing: 0.02em;
 }
 
-.hidden {
-	display: none;
-}
-
 .portfolio__title {
 	color: #2e2f42;
 	font-size: 36px;
