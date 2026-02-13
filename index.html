@@ -24,7 +24,7 @@
                     <a class="header-nav__link link" href="./index.html">Studio</a>
                 </li>
                 <li class="header-nav__item">
-                    <a class="header-nav__link link" href="./portfolio.html">Portfolio</a>
+                    <a class="header-nav__link link" href="">Portfolio</a>
                 </li>
                 <li class="header-nav__item">
                     <a class="header-nav__link link" href="">Contacts</a>
@@ -44,38 +44,38 @@
     </header>
 
     <main>
-        <section>
-            <h1>Effective Solutions for Your Business</h1>
-            <button type="button">Order Service</button>
+        <section class="hero">
+            <h1 class="hero__title">Effective Solutions for Your Business</h1>
+            <button class="hero__button" type="button">Order Service</button>
         </section>
 
-        <section>
+        <section class="company">
             <!-- hidden title h2 -->
-            <h2>Hidden</h2>
-            <ul>
-                <li>
-                    <h3>Strategy</h3>
-                    <p>
+            <h2 class="hidden">Hidden</h2>
+            <ul class="list">
+                <li class="company__item">
+                    <h3 class="company__title">Strategy</h3>
+                    <p class="company__text">
                         Our goal is to identify the business problem to walk away with the
                         perfect and creative solution.
                     </p>
                 </li>
-                <li>
-                    <h3>Punctuality</h3>
-                    <p>
+                <li class="company__item">
+                    <h3 class="company__title">Punctuality</h3>
+                    <p class="company__text">
                         Bring the key message to the brand's audience for the best price
                         within the shortest possible time.
                     </p>
                 </li>
-                <li>
-                    <h3>Diligence</h3>
-                    <p>
+                <li class="company__item">
+                    <h3 class="company__title">Diligence</h3>
+                    <p class="company__text">
                         Research and confirm brands with the strongest digital growth opportunities and minimize risk.
                     </p>
                 </li>
-                <li>
-                    <h3>Technologies</h3>
-                    <p>
+                <li class="company__item">
+                    <h3 class="company__title">Technologies</h3>
+                    <p class="company__text">
                         Design practice focused on digital experiences. We bring forth a
                         deep passion for problem-solving.
                     </p>
@@ -83,78 +83,65 @@
             </ul>
         </section>
 
-        <section>
-            <h2>Our Team</h2>
-            <ul>
-                <li>
+        <section class="team">
+            <h2 class="team__title">Our Team</h2>
+            <ul class="list">
+                <li class="team__item">
                     <img src="./images/team-01.jpg" alt="photo Mark Guerrero" width="264" />
-                    <h3>Mark Guerrero</h3>
-                    <p>Product Designer</p>
+                    <h3 class="team__specialist">Mark Guerrero</h3>
+                    <p class="team__job-title">Product Designer</p>
                 </li>
-                <li>
+                <li class="team__item">
                     <img src="./images/team-02.jpg" alt="photo Tom Ford" width="264" />
-                    <h3>Tom Ford</h3>
-                    <p>Frontend Developer</p>
+                    <h3 class="team__specialist">Tom Ford</h3>
+                    <p class="team__job-title">Frontend Developer</p>
                 </li>
-                <li>
+                <li class="team__item">
                     <img src="./images/team-03.jpg" alt="photo Camila Garcia" width="264" />
-                    <h3>Camila Garcia</h3>
-                    <p>Marketing</p>
+                    <h3 class="team__specialist">Camila Garcia</h3>
+                    <p class="team__job-title">Marketing</p>
                 </li>
-                <li>
+                <li class="team__item">
                     <img src="./images/team-04.jpg" alt="photo Daniel Wilson" width="264" />
-                    <h3>Daniel Wilson</h3>
-                    <p>UI Designer</p>
+                    <h3 class="team__specialist">Daniel Wilson</h3>
+                    <p class="team__job-title">UI Designer</p>
                 </li>
             </ul>
         </section>
 
-        <section class="gallery">
-            <h2 class="hidden">Our Portfolio</h2>
+        <section class="portfolio">
+            <h2 class="portfolio__title">Our Portfolio</h2>
 
-            <ul class="gallery__list list">
-                <li class="gallery__item">
-                    <a class="gallery__link link"><img class="gallery__image" src="./images/portfolio-01.jpg"
-                            alt="Banking App Interface Concept" width="360" />
-                        <h2 class="gallery__title">Banking App Interface Concept</h2>
-                        <p class="gallery__text">App</p>
-                    </a>
+            <ul class="portfolio__list list">
+                <li class="portfolio__item">
+                    <img class="portfolio__image" src="./images/portfolio01.jpg" alt="Banking App" width="360" />
+                    <h3 class="portfolio__name">Banking App</h3>
+                    <p class="portfolio__text">App</p>
                 </li>
-                <li class="gallery__item">
-                    <a class="gallery__link link">
-                        <img class="gallery__image" src="./images/portfolio-02.jpg" alt="Cashless Payment"
-                            width="360" />
-                        <h2 class="gallery__title">Cashless Payment</h2>
-                        <p class="gallery__text">Marketing</p>
-                    </a>
+                <li class="portfolio__item">
+                    <img class="portfolio__image" src="./images/portfolio02.jpg" alt="Cashless Payment" width="360" />
+                    <h3 class="portfolio__name">Cashless Payment</h3>
+                    <p class="portfolio__text">Marketing</p>
                 </li>
-                <li class="gallery__item">
-                    <a class="gallery__link link"><img class="gallery__image" src="./images/portfolio-03.jpg"
-                            alt="Meditation App" width="360" />
-                        <h2 class="gallery__title">Meditation App</h2>
-                        <p class="gallery__text">App</p>
-                    </a>
+                <li class="portfolio__item">
+                    <img class="portfolio__image" src="./images/portfolio03.jpg" alt="Meditation App" width="360" />
+                    <h3 class="portfolio__name">Meditation App</h3>
+                    <p class="portfolio__text">App</p>
                 </li>
-                <li class="gallery__item">
-                    <a class="gallery__link link"><img class="gallery__image" src="./images/portfolio-04.jpg"
-                            alt="Taxi Service" width="360" />
-                        <h2 class="gallery__title">Taxi Service</h2>
-                        <p class="gallery__text">Marketing</p>
-                    </a>
+                <li class="portfolio__item">
+                    <img class="portfolio__image" src="./images/portfolio04.jpg" alt="Taxi Service" width="360" />
+                    <h3 class="portfolio__name">Taxi Service</h3>
+                    <p class="portfolio__text">Marketing</p>
                 </li>
-                <li class="gallery__item">
-                    <a class="gallery__link link"><img class="gallery__image" src="./images/portfolio-05.jpg"
-                            alt="Screen Illustrations" width="360" />
-                        <h2 class="gallery__title">Screen Illustrations</h2>
-                        <p class="gallery__text">Design</p>
-                    </a>
+                <li class="portfolio__item">
+                    <img class="portfolio__image" src="./images/portfolio05.jpg" alt="Screen Illustrations" width="360" />
+                    <h3 class="portfolio__name">Screen Illustrations</h3>
+                    <p class="portfolio__text">Design</p>
                 </li>
-                <li class="gallery__item">
-                    <a class="gallery__link link">
-                        <img class="gallery__image" src="./images/portfolio-06.jpg" alt="Online Courses" width="360" />
-                        <h2 class="gallery__title">Online Courses</h2>
-                        <p class="gallery__text">Marketing</p>
-                    </a>
+                <li class="portfolio__item">
+                    <img class="portfolio__image" src="./images/portfolio06.jpg" alt="Online Courses" width="360" />
+                    <h3 class="portfolio__name">Online Courses</h3>
+                    <p class="portfolio__text">Marketing</p>
                 </li>
             </ul>
         </section>
